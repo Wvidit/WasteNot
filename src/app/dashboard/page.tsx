@@ -1,7 +1,7 @@
 "use client";
 
 import { Header } from "@/components/layout/header";
-import { useWasteStore } from "@/lib/hooks/use-waste-store";
+import { useWasteStore } from "@/app/lib/hooks/use-waste-store";
 import { StatsCards } from "@/components/dashboard/stats-cards";
 import { WasteChart } from "@/components/dashboard/waste-chart";
 import { WasteLogsList } from "@/components/dashboard/waste-logs-list";
