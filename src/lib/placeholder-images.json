@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "food-waste-placeholder",
+      "description": "A placeholder image for food waste photo upload, showing a plate with some leftovers.",
+      "imageUrl": "https://images.unsplash.com/photo-1661417342424-1feeb2282f43?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmb29kJTIwbGVmdG92ZXJzfGVufDB8fHx8MTc2OTUyMTE2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food leftovers"
+    }
+  ]
 }
